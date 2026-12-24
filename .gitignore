@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.env
+.terraform/
+*.tfstate*
+.local/
+CLAUDE.local.md

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(**/src/**)",
+      "Edit(**/*.java)",
+      "Edit(**/*.tf)",
+      "Read(**/.env)"
+    ]
+  }
+}
