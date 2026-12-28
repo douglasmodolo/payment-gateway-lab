@@ -14,9 +14,12 @@ continua na seguinte. Se atrasar muito, corte as semanas 11 e 12 antes das outra
 Nesta ordem:
 
 1. ~~Curso "Spring Boot 3: desenvolva uma API Rest em Java" (Alura, 10h).~~ Concluído.
-2. Curso "Spring Boot 3: aplique boas práticas e proteja uma API Rest" (Alura, 12h), só as
-   seções "Boas práticas na API" e "Lidando com erros". O restante fica para a semana 10.
-3. Básico de Docker (ver Conteúdos): imagem, volume, rede e Compose.
+2. ~~Curso "Spring Boot 3: aplique boas práticas e proteja uma API Rest" (Alura, 12h), só as
+   seções "Boas práticas na API" e "Lidando com erros".~~ Concluído. O restante fica para a
+   semana 10.
+3. Curso "Docker na prática para Backend Java" (Alura, 8h), só as seções "Docker para
+   Desenvolvimento" e "Orquestração com Docker Compose". Termina com um `compose.yaml` neste
+   repo que sobe o Postgres e mantém os dados depois de remover o container.
 
 A conta grátis do LocalStack só é necessária na semana 4. O token fica no `.env`, nunca no Git.
 
@@ -129,14 +132,16 @@ Ninguém precisa terminar um curso.
 | Quando | Assunto | Curso | Como fazer |
 |---|---|---|---|
 | Antes da 1 | Spring Boot | Alura, Spring Boot 3: desenvolva uma API Rest em Java | Concluído |
-| Antes da 1 | Spring Boot | Alura, Spring Boot 3: aplique boas práticas e proteja uma API Rest | Só "Boas práticas na API" e "Lidando com erros" |
-| Antes da 1 | Docker | Alura, Docker: criando e gerenciando containers | Imagem, volume, rede e Compose |
+| Antes da 1 | Spring Boot | Alura, Spring Boot 3: aplique boas práticas e proteja uma API Rest | Concluído ("Boas práticas na API" e "Lidando com erros") |
+| Antes da 1 | Docker | Alura, Docker na prática para Backend Java | "Docker para Desenvolvimento" e "Orquestração com Docker Compose" |
+| Se precisar | Docker | Alura, Docker: criando e gerenciando containers | Só "Persistindo dados", se volume não ficar claro |
 | 2 | Testes | Alura, testes de integração em Java (JUnit 5, Mockito, Testcontainers) | Só as aulas de JUnit e Testcontainers |
 | 2 | Métricas | Alura, Observabilidade: coletando métricas de uma aplicação com Prometheus | Instrumentação e PromQL básico |
 | 2 | Grafana | Alura, Monitoramento com Prometheus, Grafana e Alertmanager | Só a parte de painéis |
 | 3 | Kafka | Udemy, Apache Kafka for Beginners, Stephane Maarek | Teoria, produtor e consumidor |
 | 4 | Terraform | Alura, Terraform: provisionando infraestrutura na nuvem | Provider, resource, plan, apply e state |
 | 10 | Segurança | Alura, Spring Boot 3: aplique boas práticas e proteja uma API Rest | Spring Security, JSON Web Token e Controle de acesso |
+| 12 | Docker | Alura, Docker na prática para Backend Java | "Build e Teste com Docker", para rodar a API em container |
 
 ### Sem curso: documentação e prática
 
